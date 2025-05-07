@@ -5,7 +5,7 @@ Proje sayfası concept dosyası
 * "projectsTab_SideBarTabs" elementine tıkla
 
 # Projects sayfasına yönlendiği ve sayfa elementlerinin ekrana geldiği görülür
-* Şu anki url "https://testinium.io/project" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/project" ile aynı mı
 * "createNewProjectPanel_ProjectsPage" elementinin görünür olması kontrol edilir
 * "projectPanel_ProjectsPage" elementinin görünür olması kontrol edilir
 * "sortByResultPanel_ProjectsPage" elementinin görünür olması kontrol edilir
@@ -16,7 +16,7 @@ Proje sayfası concept dosyası
 * "createNewProjectPanel_ProjectsPage" elementine tıkla
 
 # Proje seçimi sayfasına yönlendiği ve selenium appium service proje türlerinin ekrana geldiği görülür
-* Şu anki url "https://testinium.io/project/selection" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/project/selection" ile aynı mı
 * "seleniumProject_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "appiumProject_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "serviceProject_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
@@ -59,7 +59,7 @@ Proje sayfası concept dosyası
 * "summaryDynamic" elementine tıkla
 
 # <projectName> adlı projenin summary sayfasına yönlendiği görülür
-* Şu anki url "https://testinium.io/project/detail" içeriyor mu
+* Şu anki url "https://devcluster.testinium.io/project/detail" içeriyor mu
 * "summaryTab_ProjectsPage_Detail" elementinin "class" niteliği "active" değerini içeriyor mu
 * "title_ProjectsPage_Summary" elementinin text değeri <projectName> değerine eşit mi
 
@@ -93,7 +93,7 @@ Proje sayfası concept dosyası
 * "addPlanTab_ProjectsPage" elementine tıkla
 
 # <projectName> adlı projenin plan ekleme sayfasına yönlendiği görülür
-* Şu anki url "https://testinium.io/plan/create" içeriyor mu
+* Şu anki url "https://devcluster.testinium.io/plan/create" içeriyor mu
 * "projectName_ProjectsPage_AddPlan" elementinin görünür olması kontrol edilir
 * "projectName_ProjectsPage_AddPlan" elementinin text değeri <projectName> değerine eşit mi
 
@@ -102,7 +102,7 @@ Proje sayfası concept dosyası
 * "addScenarioTab_ProjectsPage" elementine tıkla
 
 # <projectName> adlı projenin senaryo ekleme sayfasına yönlendiği görülür
-* Şu anki url "https://testinium.io/scenario/create" içeriyor mu
+* Şu anki url "https://devcluster.testinium.io/scenario/create" içeriyor mu
 * "projectName_ProjectsPage_AddPlan" elementinin görünür olması kontrol edilir
 * "projectName_ProjectsPage_AddPlan" elementinin text değeri <projectName> değerine eşit mi
 
@@ -115,7 +115,7 @@ Proje sayfası concept dosyası
 * Yeni proje oluştur butonuna tıklanır
 * Proje seçimi sayfasına yönlendiği ve selenium appium service proje türlerinin ekrana geldiği görülür
 * <projectType> Proje tipi seçilir
-* Şu anki url "https://testinium.io/project/create?type" içeriyor mu
+* Şu anki url "https://devcluster.testinium.io/project/create?type" içeriyor mu
 * "projectName_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "projectName_ProjectsPage_CreateProject" elementine <projectName> değerini yaz
 *  "testFileType_ProjectsPage_CreateProject" elementine js ile tıkla

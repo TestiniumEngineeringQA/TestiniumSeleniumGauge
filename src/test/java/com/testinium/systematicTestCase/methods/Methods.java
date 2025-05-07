@@ -171,6 +171,20 @@ public class Methods {
         }
     }
 
+    public void clickIfElementExists(By by) {
+        try {
+            List<WebElement> elements = driver.findElements(by);
+            if (!elements.isEmpty()) {
+                elements.get(0).click();
+                logger.info("Element bulundu ve tıklandı: ");
+            } else {
+                logger.info("Element bulunamadı, devam ediliyor: ");
+            }
+        } catch (Exception e) {
+            logger.info("Element kontrolü sırasında hata oluştu: ");
+        }
+    }
+
     public void waitUntilWithoutStaleElement(By by){
 
         waitUntilWithoutStaleElement(by,30);

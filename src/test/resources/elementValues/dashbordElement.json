@@ -11,6 +11,12 @@
     "type": "xpath"
   },
   {
+
+    "key": "dashboard_popup",
+    "value": "//span[text()='OK' and contains(@class, 'ng-star-inserted')]",
+    "type": "xpath"
+  },
+  {
     "key": "scenariosls-button",
     "value": "//span[text()='Scenarios']",
     "type": "xpath"
@@ -87,13 +93,24 @@
   },
   {
     "key": "companySelect",
-    "value": "//nz-select-item[contains(@class, 'ant-select-selection-item') and text()[normalize-space()='mehmet_aksahin']]",
+    "value": "//*[@id='selectedCompany']/nz-select-top-control/nz-select-item",
+    "type": "xpath"
+  },
+  {
+    "key": "companyInput",
+    "value": "//*[@id='selectedCompany']/nz-select-top-control/nz-select-search/input",
     "type": "xpath"
   },
   {
     "key": "planDetail_Table",
     "value": "latest-plan-runs-detail-button",
     "type": "id"
+  },
+  {
+
+    "key": "companySelect_Name",
+    "value": "//div[@class='ant-select-item-option-content' and normalize-space()='authtest']",
+    "type": "xpath"
 
   },
   {

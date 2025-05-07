@@ -46,6 +46,12 @@ public class StepImplementation {
         methods.clickElement(methods.getBy(key));
     }
 
+    @Step("<key> elementi varsa tıkla")
+    public void clickIfElementExists(String key) {
+
+        methods.clickIfElementExists(methods.getBy(key));
+    }
+
     @Step("<key> elementine random tıkla")
     public void clickElementRandom(String key) {
         int number = methodsUtil.randomNumber(0, 10);

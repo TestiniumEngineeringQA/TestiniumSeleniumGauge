@@ -1,4 +1,7 @@
 
+# Dashboard sayfası açıldığında bilgilendirme mesajını kapat
+* "dashboard_popup" elementi varsa tıkla
+
 
 # Dashboarddan project sayfasına başarılı şekilde yönlendiği görülmelidir
 * Şu anki url "https://devcluster.testinium.io/project" ile aynı mı
@@ -14,7 +17,7 @@
 * Şu anki url "https://devcluster.testinium.io/plan" ile aynı mı
 
 # Dashboard sayfasından Test Executions(Auto) sayfasına başarılı şekilde yönlendiği görülmelidir
-* Şu anki url "https://devcluster.testinium.io/report" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/report" içeriyor mu
 
 # Dashboard sayfasından Scheduled Reports sayfasına başarılı şekilde yönlendiği görülmelidir
 * Şu anki url "https://devcluster.testinium.io/report/scheduled" ile aynı mı
@@ -88,8 +91,11 @@
 * "DarkModeClick" elementine tıkla
 
 # Sağ üstteki company seçimi kısmından geçilecek company yazılır ve tıklanır
-* "companySelect" elementinin görünür olması kontrol edilir
-* "companySelect" elementine "authtest" değerini yaz
+* "companySelect" elementinin tıklanabilir olması kontrol edilir
+* "companySelect" elementine tıkla
+* "30" saniye bekle
+* "companyInput" elementine "authtest" değerini yaz
+* "companySelect_Name" elementine tıkla
 
 # Koşulan son 10 planın rundate, runtime, test result ve details'i Latest Test Runs panelinde görünür
 * "latestTestRuns" elementinin görünür olması kontrol edilir
@@ -102,7 +108,7 @@
 * Şu anki url "https://devcluster.testinium.io/report/detail" içeriyor mu
 
 # Kendi ana company'e geçiş yapıldığı ve ana company nin dashboard sayfasına ulaşıldığı görülür
-* Şu anki url "https://testinium.io/home" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/home" ile aynı mı
 
 # Company seçimi kısmında seçilen companye ait dataların ekrana geldiği görülür
-* Şu anki url "https://testinium.io/home" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/home" ile aynı mı

@@ -2,6 +2,7 @@ Dashboard sayfası spec dosyası
 =====================
 
 * Geçerli login yapılır ve hesaba giriş yapılır
+* Dashboard sayfası açıldığında bilgilendirme mesajını kapat
 
 Dashboard sayfasından project sayfasına geçiş
 -------------------------------

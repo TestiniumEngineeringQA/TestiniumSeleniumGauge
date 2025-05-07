@@ -122,7 +122,7 @@ Tags:LinkedinIleGirisKontrolu
 
 * "https://account-devcluster.testinium.io/uaa/login" sayfasına gelinir
 * Linkedin butonuna tıklanır
- Linkedin ile giriş sayfasının ekrana geldiği görülür
+" Linkedin butonu bulunmuyor
 
 Google ile giriş kontrolü
 --------------------------
@@ -130,7 +130,7 @@ Tags: GoogleIleGirisKontrolu
 
 * "https://account-devcluster.testinium.io/uaa/login" sayfasına gelinir
 * Google butonuna tıklanır
- Google ile giriş sayfasının ekrana geldiği görülür
+* Google ile giriş sayfasının ekrana geldiği görülür
 
 Github ile giriş kontrolü
 -------------------------
@@ -139,5 +139,6 @@ Tags: GithubIleGirisKontrolu
 * "https://account-devcluster.testinium.io/uaa/login" sayfasına gelinir
 * Github butonuna tıklanır
 * Github ile giriş sayfasının ekrana geldiği görülür
+" Github butonu bulunmuyor
 
 

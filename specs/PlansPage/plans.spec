@@ -16,7 +16,7 @@ Tags: PlanSayfasindanProjectSayfasinaGecis
 
 * Plans tabına tıklanır
 * Projects tabına tıklanır
-* Şu anki url "https://testinium.io/project" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/project" ile aynı mı
 
 Plan sayfasından scenarios sayfasına geçiş
 --------------------------------
@@ -24,7 +24,7 @@ Tags: PlanSayfasindanScenariosSayfasinaGecis
 
 * Plans tabına tıklanır
 * Scenarios tabına tıklanır
-* Şu anki url "https://testinium.io/scenario" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/scenario" ile aynı mı
 
 Plan sayfasından Test Executions(auto) sayfasına geçiş
 --------------------------------
@@ -33,7 +33,7 @@ Tags: PlanSayfasindanTestExecutionAutoSayfasinaGecis
 * Plans tabına tıklanır
 * Reports tabına tıkla
 * Test Executions Auto tabına tıkla
-* Şu anki url "https://testinium.io/report" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/report" içeriyor mu
 
 Plan sayfasından Scheduled Reports sayfasına geçiş
 --------------------------
@@ -43,7 +43,7 @@ Tags: PlanSayfasindanScheduledReportsSayfasinaGecis
 * Reports tabına tıkla
 * Scheduled Reports tabına tıkla
 * Dashboard sayfasından Scheduled Reports sayfasına başarılı şekilde yönlendiği görülmelidir
-* Şu anki url "https://testinium.io/report/scheduled" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/report/scheduled" ile aynı mı
 
 Plan sayfasından Smart Prioritization Report sayfasına geçiş
 ------------------------------
@@ -53,7 +53,7 @@ Tags: PlanSayfasindanSmartPrioritizationReportSayfasinaGecis
 * Reports tabına tıkla
 * Smart priorization reports tabına tıkla
 * Dashboard sayfasından Smart Prioritization sayfasına başarılı şekilde yönlendiği görülmelidir
-* Şu anki url "https://testinium.io/report/graph" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/report/graph" ile aynı mı
 
 Plan sayfasından Automated Tests sayfasına geçiş
 ------------------------------
@@ -63,7 +63,7 @@ Tags: PlanSayfasindanAutomatedTestsSayfasinaGecis
 * Reports tabına tıkla
 * Automated Tests tabına tıkla
 * Dashboard sayfasından Automated Tests sayfasına başarılı şekilde yönlendiği görülmelidir
-* Şu anki url "https://testinium.io/automated/code-generator" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/automated/code-generator" ile aynı mı
 
 Plans Sayfası Kontrolü
 ----------------

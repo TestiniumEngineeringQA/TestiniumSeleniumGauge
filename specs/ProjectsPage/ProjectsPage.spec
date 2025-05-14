@@ -58,49 +58,51 @@ Projects sayfası-Project Panel-Summary
 Tags: ProjectsSayfasiProjectPanelSummary
 
 * Projects tabına tıklanır
-* Proje panelindeki "CucumberProject" adlı projenin summary butonuna tıklanır
-* "CucumberProject" adlı projenin summary sayfasına yönlendiği görülür
+* Proje panelindeki "CucumberService" adlı projenin summary butonuna tıklanır
+* "CucumberService" adlı projenin summary sayfasına yönlendiği görülür
 
 Projects sayfası-Project Panel-Scenarios
 ----------------------------------------
 Tags: ProjectsSayfasiProjectPanelScenarios
 
 * Projects tabına tıklanır
-* Proje panelindeki "CucumberProject" adlı projenin scenarios butonuna tıklanır
-* "CucumberProject" adlı projenin scenarios sayfasına yönlendiği görülür
+* Proje panelindeki "CucumberService" adlı projenin scenarios butonuna tıklanır
+* "CucumberService" adlı projenin scenarios sayfasına yönlendiği görülür
 
 Projects sayfası-Project Panel-Plans
 ----------------------------------------
 Tags: ProjectsSayfasiProjectPanelPlans
 
 * Projects tabına tıklanır
-* Proje panelindeki "CucumberProject" adlı projenin plans butonuna tıklanır
-* "CucumberProject" adlı projenin plans sayfasına yönlendiği görülür
+* Proje panelindeki "CucumberService" adlı projenin plans butonuna tıklanır
+* "CucumberService" adlı projenin plans sayfasına yönlendiği görülür
 
 Projects sayfası-Project Panel-Add-Add Plan
 -------------------------------------------
 Tags: ProjectSayfasiProjectPanelAddAddPlan
 
 * Projects tabına tıklanır
-* Proje panelindeki "ServiceKarate" adlı projenin add butonuna tıklanır
+* Proje arama kutusuna "ServiceKarateDemo" yazılır
+* Proje panelindeki "ServiceKarateDemo" adlı projenin add butonuna tıklanır
 * Add plan tabına tıklanır
-* "ServiceKarate" adlı projenin plan ekleme sayfasına yönlendiği görülür
+* "ServiceKarateDemo" adlı projenin plan ekleme sayfasına yönlendiği görülür
 
 Projects sayfası-Project Panel-Add-Add Scenario
 -------------------------------------------
 Tags: ProjectSayfasiProjectPanelAddAddScenario
 
 * Projects tabına tıklanır
-* Proje panelindeki "ServiceDenemee" adlı projenin add butonuna tıklanır
+* Proje arama kutusuna "ServiceKarateDemo" yazılır
+* Proje panelindeki "ServiceKarateDemo" adlı projenin add butonuna tıklanır
 * Add scenario tabına tıklanır
-* "ServiceDenemee" adlı projenin senaryo ekleme sayfasına yönlendiği görülür
+* "ServiceKarateDemo" adlı projenin senaryo ekleme sayfasına yönlendiği görülür
 
 Projects sayfası-Project Panel-Delete
 -------------------------------------
 Tags: ProjectsSayfasiProjectPanelDelete
 
 * Projects tabına tıklanır
-* "deleteTest" adıyla "selenium" "SELENIUM JAVA" projesi oluştur
+* "deleteTest" adıyla "project-link-selenium" "SELENIUM JAVA" projesi oluştur
 * Projects tabına tıklanır
 * "deleteTest" adlı proje silinir.
 

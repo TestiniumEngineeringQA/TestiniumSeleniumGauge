@@ -16,13 +16,13 @@
   },
   {
     "key": "CreateNewPlanButton",
-    "value": "//button[contains(text(),'CREATE NEW PLAN')]",
-    "type": "xpath"
+    "value": "create-new-plan-button",
+    "type": "id"
   },
   {
     "key": "CreateNewGroupButton",
-    "value": "//button[contains(text(),' CREATE NEW PLAN GROUP ')]",
-    "type": "xpath"
+    "value": "create-new-group-button",
+    "type": "id"
   },
   {
     "key": "PlatformSelectionTitle",
@@ -107,13 +107,13 @@
 ,
   {
     "key": "AddButtonWeb",
-    "value": "button[class='btn btn-outline inline']",
-    "type": "css"
+    "value": "//*[@id=\"main-section\"]/app-plan-create/div/div/app-plan-create-properties/div/div/div[3]/div[1]/div[1]/div[2]/div[2]/div/div/form/button",
+    "type": "xpath"
   },
   {
     "key": "AddButtonMobile",
-    "value": "div[class='screen-resolution text-right']",
-    "type": "css"
+    "value": "//*[@id=\"main-section\"]/app-plan-create/div/div/app-plan-create-properties/div/div/div[3]/div[1]/div[1]/div[2]/div[2]/div/div/button",
+    "type": "xpath"
   },
   {
     "key": "SelectProjectCombobox",
@@ -142,8 +142,8 @@
   },
   {
     "key": "CreatePlanSaveButton",
-    "value": "button[class='btn btn-primary btn-lg ng-star-inserted ladda-button']",
-    "type": "css"
+    "value": "save-button",
+    "type": "id"
   },
   {
     "key": "IOStitle",
@@ -263,8 +263,13 @@
     "key": "FirstPlanRun",
     "value": "tr[id='18470']>td:nth-of-type(10)>button:nth-of-type(3)",
     "type": "css"
-  }
+  },
 
+  {
+    "key": "CreateProjectProjectName",
+    "value": "//*[@id='projectName']/nz-select-top-control/nz-select-search/input",
+    "type": "xpath"
+  }
 
 
 

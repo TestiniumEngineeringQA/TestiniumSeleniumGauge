@@ -11,9 +11,12 @@ This is a concept file with following syntax for each concept.
 * "AmazonMasterTest" elementine tıkla
 
 # Select Mobile Project
-* "SelectProjectCombobox" elementine tıkla
-* "GaugeAppiumAndroid" elementinin görünür olması kontrol edilir
-* "GaugeAppiumAndroid" elementine tıkla
+* "CreateProjectProjectName" elementinin görünür olması kontrol edilir
+* "CreateProjectProjectName" elementine tıkla
+* "CreateProjectProjectName" elementine "AppiumGaugeAppCircleDevCluster" değerini yaz
+* "CreateProjectProjectName" elementine "ENTER" keyini yolla
+ "GaugeAppiumAndroid" elementinin görünür olması kontrol edilir
+ "GaugeAppiumAndroid" elementine tıkla
 
 # Select Service Project
 * "SelectProjectCombobox" elementine tıkla
@@ -27,7 +30,7 @@ This is a concept file with following syntax for each concept.
 * "PlansButton" elementine tıkla
 
 # Plans sayfasının elementleri kontrol edilir
-* Şu anki url "https://testinium.io/plan" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/plan" ile aynı mı
 * "AllPlansText" elementinin görünür olması kontrol edilir
 * "PlanNameText" elementinin görünür olması kontrol edilir
 * "CreateNewPlanButton" elementinin görünür olması kontrol edilir
@@ -36,7 +39,11 @@ This is a concept file with following syntax for each concept.
 * "CreateNewGroupButton" elementinin tıklanabilir olması kontrol edilir
 
 # PlanCreate Sayfası Web için Kontrolü
-* Şu anki url "https://testinium.io/plan/create" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/plan/create" ile aynı mı
+* "CreateProjectProjectName" elementinin görünür olması kontrol edilir
+* "CreateProjectProjectName" elementine tıkla
+* "CreateProjectProjectName" elementine "cloudtesti" değerini yaz
+* "CreateProjectProjectName" elementine "ENTER" keyini yolla
 * "PlatformSelectionTitle" elementinin görünür olması kontrol edilir
 * "OperatingSystemTitle" elementinin görünür olması kontrol edilir
 * "BrowserTitle" elementinin görünür olması kontrol edilir
@@ -60,8 +67,8 @@ This is a concept file with following syntax for each concept.
 * "InternetExplorerCheckbox" elementinin tıklanabilir olması kontrol edilir
 * "OperaCheckbox" elementinin görünür olması kontrol edilir
 * "OperaCheckbox" elementinin tıklanabilir olması kontrol edilir
-* "EdgeCheckbox" elementinin görünür olması kontrol edilir
-* "EdgeCheckbox" elementinin tıklanabilir olması kontrol edilir
+ "EdgeCheckbox" elementinin görünür olması kontrol edilir
+ "EdgeCheckbox" elementinin tıklanabilir olması kontrol edilir
 * "ScreenResolutionDropdown" elementinin görünür olması kontrol edilir
 * "ScreenResolutionDropdown" elementinin tıklanabilir olması kontrol edilir
 * "AddButtonWeb" elementinin görünür olması kontrol edilir
@@ -73,7 +80,7 @@ This is a concept file with following syntax for each concept.
 
 # Rastgele Yeni Plan Oluşturma
 //* "CreateNewPlanButton" elementine tıkla
-*"SelectProjectCombobox" dropdown elementinin "3" indexine tıkla
+*"CreateProjectProjectName" dropdown elementinin "3" indexine tıkla
 //* "SelectProjectCombobox" dropdown elementinin Random indexine tıkla
 // "DropdownFirstElement" elementine tıkla
 // * "SelectProjectCombobox" elementineeee tıkla
@@ -100,20 +107,20 @@ This is a concept file with following syntax for each concept.
 * "AndroidTitle" elementinin görünür olması kontrol edilir
 * "APPLECheckbox" elementinin görünür olması kontrol edilir
 * "APPLECheckbox" elementinin tıklanabilir olması kontrol edilir
-* "GOOGLECheckbox" elementinin görünür olması kontrol edilir
-* "GOOGLECheckbox" elementinin tıklanabilir olması kontrol edilir
-* "HUAWEICheckbox" elementinin görünür olması kontrol edilir
-* "HUAWEICheckbox" elementinin tıklanabilir olması kontrol edilir
-* "LGCheckbox" elementinin görünür olması kontrol edilir
-* "LGCheckbox" elementinin tıklanabilir olması kontrol edilir
-* "ONEPLUSCheckbox" elementinin görünür olması kontrol edilir
-* "ONEPLUSCheckbox" elementinin tıklanabilir olması kontrol edilir
+"GOOGLECheckbox" elementinin görünür olması kontrol edilir
+"GOOGLECheckbox" elementinin tıklanabilir olması kontrol edilir
+"HUAWEICheckbox" elementinin görünür olması kontrol edilir
+"HUAWEICheckbox" elementinin tıklanabilir olması kontrol edilir
+"LGCheckbox" elementinin görünür olması kontrol edilir
+"LGCheckbox" elementinin tıklanabilir olması kontrol edilir
+"ONEPLUSCheckbox" elementinin görünür olması kontrol edilir
+"ONEPLUSCheckbox" elementinin tıklanabilir olması kontrol edilir
 * "SAMSUNGCheckbox" elementinin görünür olması kontrol edilir
 * "SAMSUNGCheckbox" elementinin tıklanabilir olması kontrol edilir
-* "XIAOMICheckbox" elementinin görünür olması kontrol edilir
-* "XIAOMICheckbox" elementinin tıklanabilir olması kontrol edilir
-* "Iphone11Checkbox" elementinin görünür olması kontrol edilir
-* "Iphone11Checkbox" elementinin tıklanabilir olması kontrol edilir
+"XIAOMICheckbox" elementinin görünür olması kontrol edilir
+"XIAOMICheckbox" elementinin tıklanabilir olması kontrol edilir
+"Iphone11Checkbox" elementinin görünür olması kontrol edilir
+"Iphone11Checkbox" elementinin tıklanabilir olması kontrol edilir
 * "TestRunTypeTitle" elementinin görünür olması kontrol edilir
 * "TestRunTypeTitle" elementinin tıklanabilir olması kontrol edilir
 * "AddButtonMobile" elementinin görünür olması kontrol edilir

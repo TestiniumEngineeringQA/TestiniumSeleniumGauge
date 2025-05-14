@@ -7,7 +7,7 @@ Proje sayfası concept dosyası
 # Projects sayfasına yönlendiği ve sayfa elementlerinin ekrana geldiği görülür
 * Şu anki url "https://devcluster.testinium.io/project" ile aynı mı
 * "createNewProjectPanel_ProjectsPage" elementinin görünür olması kontrol edilir
-* "projectPanel_ProjectsPage" elementinin görünür olması kontrol edilir
+ "projectPanel_ProjectsPage" elementinin görünür olması kontrol edilir
 * "sortByResultPanel_ProjectsPage" elementinin görünür olması kontrol edilir
 * "projectSearch_ProjectsPage" elementinin görünür olması kontrol edilir
 
@@ -69,7 +69,7 @@ Proje sayfası concept dosyası
 * "scenariosDynamic" elementine tıkla
 
 # <projectName> adlı projenin scenarios sayfasına yönlendiği görülür
-* Şu anki url "/scenarios?project=7440&plan=0&page=1" ile sonlanıyor mu
+* Şu anki url "/scenarios?project=506&plan=0&page=1" ile sonlanıyor mu
 * "projectName_ProjectsPage_Scenarios" elementinin görünür olması kontrol edilir
 * "projectName_ProjectsPage_Scenarios" elementinin text değeri <projectName> değerine eşit mi
 
@@ -79,7 +79,7 @@ Proje sayfası concept dosyası
 * "plansDynamic" elementine tıkla
 
 # <projectName> adlı projenin plans sayfasına yönlendiği görülür
-* Şu anki url "plans?page=1&id=7440" ile sonlanıyor mu
+* Şu anki url "plans?page=1&id=506" ile sonlanıyor mu
 * "projectName_ProjectsPage_Scenarios2" elementinin görünür olması kontrol edilir
 * "projectName_ProjectsPage_Scenarios2" elementinin text değeri <projectName> değerine eşit mi
 
@@ -152,7 +152,7 @@ Proje sayfası concept dosyası
 * "propertiesTab_ProjectsPage_Detail" elementine tıkla
 
 # <projectName> adıyla Selenium Gauge projesi oluşturulur
-* <projectName> adıyla "selenium" "SELENIUM GAUGE" projesi oluştur
+* <projectName> adıyla "project-link-selenium" "SELENIUM GAUGE" projesi oluştur
 * Projenin properties tabına tıklanır
 * "testFileType_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "testFileType_ProjectsPage_CreateProject" elementinin "ng-reflect-model" niteliği "SELENIUM_GAUGE" değerine eşit mi
@@ -163,7 +163,7 @@ Proje sayfası concept dosyası
 * "projectIconDynamic" elementinin "src" niteliği "chrome.svg" değerini içeriyor mu
 
 # <projectName> adıyla Selenium Java projesi oluşturulur
-* <projectName> adıyla "selenium" "SELENIUM JAVA" projesi oluştur
+* <projectName> adıyla "project-link-selenium" "SELENIUM JAVA" projesi oluştur
 * Projenin properties tabına tıklanır
 * "testFileType_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "testFileType_ProjectsPage_CreateProject" elementinin "ng-reflect-model" niteliği "SELENIUM_JAVA" değerine eşit mi
@@ -174,7 +174,7 @@ Proje sayfası concept dosyası
 * "projectIconDynamic" elementinin "src" niteliği "chrome.svg" değerini içeriyor mu
 
 # <projectName> adıyla Selenium Cucumber projesi oluşturulur
-* <projectName> adıyla "selenium" "SELENIUM CUCUMBER" projesi oluştur
+* <projectName> adıyla "project-link-selenium" "SELENIUM CUCUMBER" projesi oluştur
 * Projenin properties tabına tıklanır
 * "testFileType_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "testFileType_ProjectsPage_CreateProject" elementinin "ng-reflect-model" niteliği "SELENIUM_CUCUMBER" değerine eşit mi
@@ -185,7 +185,7 @@ Proje sayfası concept dosyası
 * "projectIconDynamic" elementinin "src" niteliği "chrome.svg" değerini içeriyor mu
 
 # <projectName> adıyla Appium Java projesi oluşturulur
-* <projectName> adıyla "appium" "APPIUM JAVA" projesi oluştur
+* <projectName> adıyla "project-link-appium" "APPIUM JAVA" projesi oluştur
 * Projenin properties tabına tıklanır
 * "testFileType_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "testFileType_ProjectsPage_CreateProject" elementinin "ng-reflect-model" niteliği "APPIUM_JAVA" değerine eşit mi
@@ -196,7 +196,7 @@ Proje sayfası concept dosyası
 * "projectIconDynamic" elementinin "src" niteliği "mobile.svg" değerini içeriyor mu
 
 # <projectName> adıyla Appium Cucumber projesi oluşturulur
-* <projectName> adıyla "appium" "APPIUM CUCUMBER" projesi oluştur
+* <projectName> adıyla "project-link-appium" "APPIUM CUCUMBER" projesi oluştur
 * Projenin properties tabına tıklanır
 * "testFileType_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "testFileType_ProjectsPage_CreateProject" elementinin "ng-reflect-model" niteliği "APPIUM_CUCUMBER" değerine eşit mi
@@ -207,7 +207,7 @@ Proje sayfası concept dosyası
 * "projectIconDynamic" elementinin "src" niteliği "mobile.svg" değerini içeriyor mu
 
 # <projectName> adıyla Appium Gauge projesi oluşturulur
-* <projectName> adıyla "appium" "APPIUM GAUGE" projesi oluştur
+* <projectName> adıyla "project-link-appium" "APPIUM GAUGE" projesi oluştur
 * Projenin properties tabına tıklanır
 * "testFileType_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "testFileType_ProjectsPage_CreateProject" elementinin "ng-reflect-model" niteliği "APPIUM_GAUGE" değerine eşit mi
@@ -218,7 +218,7 @@ Proje sayfası concept dosyası
 * "projectIconDynamic" elementinin "src" niteliği "mobile.svg" değerini içeriyor mu
 
 # <projectName> adıyla Service Karate projesi oluşturulur
-* <projectName> adıyla "service" "SERVICE KARATE" projesi oluştur
+* <projectName> adıyla "project-link-service" "SERVICE KARATE" projesi oluştur
 * Projenin properties tabına tıklanır
 * "testFileType_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "testFileType_ProjectsPage_CreateProject" elementinin "ng-reflect-model" niteliği "SERVICE_KARATE" değerine eşit mi
@@ -229,7 +229,7 @@ Proje sayfası concept dosyası
 * "projectIconDynamic" elementinin "src" niteliği "service.svg" değerini içeriyor mu
 
 # <projectName> adıyla Service Java projesi oluşturulur
-* <projectName> adıyla "service" "SERVICE JAVA" projesi oluştur
+* <projectName> adıyla "project-link-service" "SERVICE JAVA" projesi oluştur
 * Projenin properties tabına tıklanır
 * "testFileType_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "testFileType_ProjectsPage_CreateProject" elementinin "ng-reflect-model" niteliği "SERVICE_JAVA" değerine eşit mi
@@ -240,7 +240,7 @@ Proje sayfası concept dosyası
 * "projectIconDynamic" elementinin "src" niteliği "service.svg" değerini içeriyor mu
 
 # <projectName> adıyla Service Gauge projesi oluşturulur
-* <projectName> adıyla "service" "SERVICE GAUGE" projesi oluştur
+* <projectName> adıyla "project-link-service" "SERVICE GAUGE" projesi oluştur
 * Projenin properties tabına tıklanır
 * "testFileType_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "testFileType_ProjectsPage_CreateProject" elementinin "ng-reflect-model" niteliği "SERVICE_GAUGE" değerine eşit mi
@@ -251,7 +251,7 @@ Proje sayfası concept dosyası
 * "projectIconDynamic" elementinin "src" niteliği "service.svg" değerini içeriyor mu
 
 # <projectName> adıyla Service Cucumber projesi oluşturulur
-* <projectName> adıyla "service" "SERVICE CUCUMBER" projesi oluştur
+* <projectName> adıyla "project-link-service" "SERVICE CUCUMBER" projesi oluştur
 * Projenin properties tabına tıklanır
 * "testFileType_ProjectsPage_CreateProject" elementinin görünür olması kontrol edilir
 * "testFileType_ProjectsPage_CreateProject" elementinin "ng-reflect-model" niteliği "SERVICE_CUCUMBER" değerine eşit mi

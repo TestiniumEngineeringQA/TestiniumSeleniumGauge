@@ -16,13 +16,13 @@
   },
   {
     "key": "projectSearch_ProjectsPage",
-    "value": "scenarioName",
+    "value": "project-name",
     "type": "id"
   },
   {
     "key": "sortByResultPanel_ProjectsPage",
-    "value": ".sort-by-result",
-    "type": "css"
+    "value": "sort-by-result",
+    "type": "class"
   },
   {
     "key": "sortByResultButton_ProjectsPage",
@@ -101,18 +101,18 @@
   },
   {
     "key": "seleniumProject_ProjectsPage_CreateProject",
-    "value": "a[id='selenium'][href='/project/create?type=selenium']",
-    "type": "css"
+    "value": "project-link-selenium",
+    "type": "id"
   },
   {
     "key": "appiumProject_ProjectsPage_CreateProject",
-    "value": "a[id='appium'][href='/project/create?type=appium']",
-    "type": "css"
+    "value": "project-link-appium",
+    "type": "id"
   },
   {
     "key": "serviceProject_ProjectsPage_CreateProject",
-    "value": "a[id='service'][href='/project/create?type=service']",
-    "type": "css"
+    "value": "project-link-service",
+    "type": "id"
   },
   {
     "key": "projectName_ProjectsPage_CreateProject",
@@ -176,7 +176,7 @@
   },
   {
     "key": "projectNameSearch_ProjectsPage",
-    "value": "//div[contains(@class,'project-panel')]//h5[text()='JavaAppium']",
+    "value": "//div[contains(@class,'project-panel')]//h5[text()='AppiumGaugeAppCircleDevCluster']",
     "type": "xpath"
   },
   {
@@ -186,7 +186,7 @@
   },
   {
     "key": "title_ProjectsPage_Summary",
-    "value": "//a[@class='ng-star-inserted' and text()='CucumberProject']",
+    "value": "//a[@class='ng-star-inserted' and text()='CucumberService']",
     "type": "xpath"
   },
   {
@@ -201,13 +201,13 @@
   },
   {
     "key": "addButtonDynamic_ProjectsPage",
-    "value": "//div[contains(@class,'project-panel') and .//h5[text()='%s']]//span[contains(@class,'bi-plus-circle')]",
-    "type": "xpath"
+    "value": "project-action-menu-0",
+    "type": "id"
   },
   {
     "key": "threeDotButtonDynamic_ProjectsPage",
-    "value": "//div[contains(@class,'project-panel') and .//h5[text()='%s']]//span[contains(@class,'fa-ellipsis')]",
-    "type": "xpath"
+    "value": "project-delete-menu-0",
+    "type": "id"
   },
   {
     "key": "summaryTab_ProjectsPage_Detail",
@@ -216,12 +216,12 @@
   },
   {
     "key": "projectName_ProjectsPage_Scenarios",
-    "value": "//table[@aria-label='Scenario List Table']/tbody/tr/td[contains(text(),'CucumberProject')]",
+    "value": "//*[@id='scenario-table']/nz-spin/div/div/nz-table-inner-default/div/table/tbody/tr[1]/td[3]",
     "type": "xpath"
   },
   {
     "key": "projectName_ProjectsPage_Scenarios2",
-    "value": "//table/tbody/tr/td[contains(text(),'CucumberProject')]",
+    "value": "//table/tbody/tr/td[contains(text(),'CucumberService')]",
     "type": "xpath"
 
   },
@@ -237,12 +237,12 @@
   },
   {
     "key": "deleteTab_ProjectsPage",
-    "value": "//a[text()='DELETE']",
-    "type": "xpath"
+    "value": "delete-project-0",
+    "type": "id"
   },
   {
     "key": "projectName_ProjectsPage_AddPlan",
-    "value": "//ng-select[@id='projectName']//span[contains(@class,'ng-value-label')]",
+    "value": "//*[@id='projectName']/nz-select-top-control/nz-select-item",
     "type": "xpath"
   },
   {
@@ -257,17 +257,17 @@
   },
   {
     "key": "testFileType_ProjectsPage_CreateProject",
-    "value": "//nz-select[@id='test-file-type']/nz-select-top-control",
-    "type": "xpath"
+    "value": "test-file-type",
+    "type": "id"
   },
   {
     "key": "saveButton_ProjectsPage_CreateProject",
-    "value": "//span[@class='ladda-label' and normalize-space()='SAVE']//parent::button",
-    "type": "xpath"
+    "value": "button-save",
+    "type": "id"
   },
   {
     "key": "message_ProjectsPage_CreateProject",
-    "value": "//div[contains(@class,'sn-content')]",
+    "value": "/html/body/div[1]/div/div/nz-notification-container/div[2]/nz-notification/div/div/div/div/div[2]/div",
     "type": "xpath"
   },
   {

@@ -19,9 +19,10 @@ This is a concept file with following syntax for each concept.
  "GaugeAppiumAndroid" elementine tıkla
 
 # Select Service Project
-* "SelectProjectCombobox" elementine tıkla
-* "ServiceDenemeeProject" elementinin görünür olması kontrol edilir
-* "ServiceDenemeeProject" elementine tıkla
+* "CreateProjectProjectName" elementinin görünür olması kontrol edilir
+* "CreateProjectProjectName" elementine tıkla
+* "CreateProjectProjectName" elementine "ServiceKarateDemo" değerini yaz
+* "CreateProjectProjectName" elementine "ENTER" keyini yolla
 
 
 # PlansPage için Plans tabına tıklanır
@@ -147,8 +148,8 @@ This is a concept file with following syntax for each concept.
 * "testDispatchMethod" elementinin tıklanabilir olması kontrol edilir
 * "PlanNameTextfield" elementinin görünür olması kontrol edilir
 * "PlanNameTextfield" elementinin tıklanabilir olması kontrol edilir
-* "SelectProjectCombobox" elementinin görünür olması kontrol edilir
-* "SelectProjectCombobox" elementinin tıklanabilir olması kontrol edilir
+* "CreateProjectProjectName" elementinin görünür olması kontrol edilir
+* "CreateProjectProjectName" elementinin tıklanabilir olması kontrol edilir
 
 
 # Service Plan Oluşturma

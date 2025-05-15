@@ -129,9 +129,10 @@ This is a concept file with following syntax for each concept.
 
 
 # Mobile Planı oluşturma
-* "SelectProjectCombobox" elementine tıkla
-* "GaugeAppiumAndroid" elementinin görünür olması kontrol edilir
-* "GaugeAppiumAndroid" elementine tıkla
+* "CreateProjectProjectName" elementinin görünür olması kontrol edilir
+* "CreateProjectProjectName" elementine tıkla
+* "CreateProjectProjectName" elementine "AppiumGaugeAppCircleDevCluster" değerini yaz
+* "CreateProjectProjectName" elementine "ENTER" keyini yolla
 * "PlanNameTextfield" elementine random  değerini yaz
 * "FirstScenarioforlist" elementinin görünür olması kontrol edilir
 * "FirstScenarioforlist" elementinin tıklanabilir olması kontrol edilir
@@ -153,9 +154,10 @@ This is a concept file with following syntax for each concept.
 
 
 # Service Plan Oluşturma
-* "SelectProjectCombobox" elementine tıkla
-* "ServiceDenemeeProject" elementinin görünür olması kontrol edilir
-* "ServiceDenemeeProject" elementine tıkla
+* "CreateProjectProjectName" elementinin görünür olması kontrol edilir
+* "CreateProjectProjectName" elementine tıkla
+* "CreateProjectProjectName" elementine "ServiceKarateDemo" değerini yaz
+* "CreateProjectProjectName" elementine "ENTER" keyini yolla
 * "PlanNameTextfield" elementine random  değerini yaz
 * "FirstScenarioforlist" elementinin görünür olması kontrol edilir
 * "FirstScenarioforlist" elementinin tıklanabilir olması kontrol edilir
@@ -165,18 +167,16 @@ This is a concept file with following syntax for each concept.
 # Plan Edit Sayfası Kontrolü
 * "PlanEditButton" elementinin görünür olması kontrol edilir
 * "PlanEditButton" elementine random tıkla
-* "5" saniye bekle
 
-#Plan Run
-* "PlansPageCombobox" elementinin görünür olması kontrol edilir
-* "PlansPageCombobox" elementinin tıklanabilir olması kontrol edilir
-* "PlansPageCombobox" elementine tıkla
-* "PlansPageCloudOtomasyon" elementinin görünür olması kontrol edilir
-* "PlansPageCloudOtomasyon" elementinin tıklanabilir olması kontrol edilir
-* "PlansPageCloudOtomasyon" elementine tıkla
+# Plan Run
+* "PlansPageProjectName" elementinin görünür olması kontrol edilir
+* "PlansPageProjectName" elementinin tıklanabilir olması kontrol edilir
+* "PlansPageProjectName" elementine tıkla
+* "PlansPageProjectName" elementine "ServiceKarateDemo" değerini yaz
+* "PlansPageProjectName" elementine "ENTER" keyini yolla
 * "PlansPageRunButton" elementinin görünür olması kontrol edilir
 * "PlansPageRunButton" elementinin tıklanabilir olması kontrol edilir
-* "PlansPageRunButton" elementine tıkla
+* "PlansPageRunButton" elementine random tıkla
 
 
 

@@ -137,8 +137,8 @@
   },
   {
     "key": "FirstScenarioforlist",
-    "value": "div[class='scenario-list']>div:nth-of-type(1)",
-    "type": "css"
+    "value": "//*[@id='scenario-list']/div[1]/app-checkbox/div/label/span[2]",
+    "type": "xpath"
   },
   {
     "key": "CreatePlanSaveButton",
@@ -200,7 +200,7 @@
 
   {
     "key": "Iphone11Checkbox",
-    "value": "//div[@class='row']/div[2]/div/div/a[14]",
+    "value": "//*[@id='mobileEnvironment']/div/div[2]/div/div/a[6]",
     "type": "xpath"
   },
   {
@@ -245,8 +245,8 @@
   },
   {
     "key": "PlanEditButton",
-    "value": "button[class='btn btn-sm btn-default btn-icon btn-outline margin-right-5']",
-    "type": "css"
+    "value": "bi-pencil-square",
+    "type": "class"
   },
   {
     "key": "PlansPageCombobox",
@@ -269,9 +269,19 @@
     "key": "CreateProjectProjectName",
     "value": "//*[@id='projectName']/nz-select-top-control/nz-select-search/input",
     "type": "xpath"
+  },
+
+  {
+    "key": "PlansPageProjectName",
+    "value": "//*[@id='project']/nz-select-top-control/nz-select-search/input",
+    "type": "xpath"
+  },
+
+  {
+    "key": "PlansPageRunButton",
+    "value": "fa-play",
+    "type": "class"
   }
-
-
 
 
 ]

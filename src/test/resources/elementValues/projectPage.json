@@ -91,18 +91,18 @@
   },
   {
     "key": "seleniumProject_ProjectsPage_CreateProject",
-    "value": "a[id='selenium'][href='/project/create?type=selenium']",
-    "type": "css"
+    "value": "project-link-selenium",
+    "type": "id"
   },
   {
     "key": "appiumProject_ProjectsPage_CreateProject",
-    "value": "a[id='appium'][href='/project/create?type=appium']",
-    "type": "css"
+    "value": "project-link-appium",
+    "type": "id"
   },
   {
     "key": "serviceProject_ProjectsPage_CreateProject",
-    "value": "a[id='service'][href='/project/create?type=service']",
-    "type": "css"
+    "value": "project-link-service",
+    "type": "id"
   },
   {
     "key": "projectName_ProjectsPage_CreateProject",

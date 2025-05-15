@@ -176,7 +176,7 @@ This is a concept file with following syntax for each concept.
 * "PlansPageProjectName" elementine "ENTER" keyini yolla
 * "PlansPageRunButton" elementinin görünür olması kontrol edilir
 * "PlansPageRunButton" elementinin tıklanabilir olması kontrol edilir
-* "PlansPageRunButton" elementine random tıkla
+* "PlansPageRunButton" elementine tıkla
 
 
 

@@ -81,13 +81,13 @@
   },
   {
     "key": "recentlyAddedButton_ProjectsPage",
-    "value": "//a[@class='dropdown-item' and text()='RECENTLY ADDED']",
-    "type": "xpath"
+    "value": "sort-option-recently-added",
+    "type": "id"
   },
   {
     "key": "sortByprojectNameButton_ProjectsPage",
-    "value": "//a[@class='dropdown-item' and text()='PROJECT NAME']",
-    "type": "xpath"
+    "value": "sort-option-project-name",
+    "type": "id"
   },
   {
     "key": "seleniumProject_ProjectsPage_CreateProject",

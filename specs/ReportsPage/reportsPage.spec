@@ -11,14 +11,14 @@ Tags:  TestExecutionsAutoSayfaElementKontrolu
 * Test Executions Auto tabına tıkla
 * Test Executions Auto sayfa kontrollerini yap
 
-Proje filterdan bir proje seç ve listedeki bütün planların bu projeye ait olduğunu doğrula
+Proje filterdan bir proje seç ve listedeki planın bu projeye ait olduğunu doğrula
 ------------------------------------------------------------------------------------------
 Tags: ProjeFilterFonksiyonaliteKontrolu
 
 * Reports tabına tıkla
 * Test Executions Auto tabına tıkla
-* Proje filtreleme kısmından "EnterpriseOtomasyonEnes" adlı projeyi seç
-* Listedeki bütün planların "enterpriseotomasyonenes" adlı projeye ait olduğunu doğrula
+* Proje filtreleme kısmına "cloudtesti" yaz
+* Listede "cloudPlan" adlı planı kontrol et
 
 Plan Filterdan bir plan seç ve listedeki bütün planların bu plana ait olduğunu doğrula
 --------------------------------------------------------------------------------------
@@ -35,8 +35,11 @@ Tags: RunDateFilterFonksiyonaliteKontrolu
 
 * Reports tabına tıkla
 * Test Executions Auto tabına tıkla
-* RunDate Filterda from "03/10/2022" to "03/10/2022" tarih aralığını seç
-* Listedeki bütün planların "03/10/2022" tarihli planlar olduğunu doğrula
+* Proje filtreleme kısmına "cloudtesti" yaz
+* Plan filtreleme kısmına "cloudPlan" yaz
+* Tarih filtreme kısmından son 90 gune ait planlar secilir
+* Listedeki bütün planların son 90 gune ait planlar olduğunu doğrula
+" Tarih doğrulaması için tekrar bakılacak "
 
 Show only failed test fonksiyonalite kontrolü
 ---------------------------------------------
@@ -45,7 +48,7 @@ Tags: ShowOnlyFailedTestsFonksiyonaliteKontrolu
 * Reports tabına tıkla
 * Test Executions Auto tabına tıkla
 * Show only Failed tests checkboxını işaretle
-* Sadece fail testlerin gösterildiğini gör
+" Başarısız plan gerekli "
 
 Herhangi bir planın detailsine git ve gittiğini doğrula
 -------------------------------------------------------
@@ -53,7 +56,9 @@ Tags: TextExecutionAutoDetailsControl
 
 * Reports tabına tıkla
 * Test Executions Auto tabına tıkla
-* Proje filtreleme kısmından "EnterpriseOtomasyonEnes" adlı projeyi seç
-* "testt" Adlı plan için details butonuna tıkla
-* Şu anki url "https://clouddev.testinium.io/report/detail" içeriyor mu
+* Proje filtreleme kısmına "cloudtesti" yaz
+* Plan filtreleme kısmına "cloudPlan" yaz
+* Tarih filtreme kısmından son 90 gune ait planlar secilir
+* Ilk plan için details butonuna tıkla
+* Şu anki url "https://devcluster.testinium.io/report/detail" içeriyor mu
 

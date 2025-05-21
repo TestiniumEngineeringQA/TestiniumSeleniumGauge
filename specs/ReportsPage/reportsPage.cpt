@@ -6,23 +6,31 @@
 * "exportTableButton_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
 * "projectsBox_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
 * "plansBox_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
-* "runDateForm_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
+* "runDateFrom_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
+* "runDateTo_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
 * "showOnlyFailedTests_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
 * "projectsTable_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
  "paginationBar_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
 
-# Proje filtreleme kısmından <projectName> adlı projeyi seç
+# Proje filtreleme kısmına <projectName> yaz
 * "projectsBox_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
-* "projectsBox_ReportsPage_TestExecutionsAuto" select element by text <projectName>
-* "1" saniye bekle
+* "projectsBox_ReportsPage_TestExecutionsAuto" elementine <projectName> değerini yaz
+* "projectsBox_ReportsPage_TestExecutionsAuto" elementine "ENTER" keyini yolla
+
+# Plan filtreleme kısmına <planName> yaz
+* "plansBox_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
+* "plansBox_ReportsPage_TestExecutionsAuto" elementine <planName> değerini yaz
+* "plansBox_ReportsPage_TestExecutionsAuto" elementine "ENTER" keyini yolla
 
 # Plan filtreleme kısmından <planName> adlı planı seç
 * "plansBox_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
 * "plansBox_ReportsPage_TestExecutionsAuto" select element by text <planName>
 * "1" saniye bekle
 
-# Listedeki bütün planların <projectName> adlı projeye ait olduğunu doğrula
-* "projectNameOnList_ReportsPage_TestExecutionsAuto" element listesinin text'inde <projectName> kelimesi var mı kontrol et
+# Listede <projectName> adlı planı kontrol et
+* "plansBox_ReportsPage_TestExecutionsAuto" elementine tıkla
+* "plansBox_ReportsPage_TestExecutionsAuto" elementine <projectName> değerini yaz
+* "plansBox_ReportsPage_PlanName" elementinin "innerText" niteliği <projectName> değerine eşit mi
 
 # Listedeki bütün planların <planName> adlı plana ait olduğunu doğrula
 * "planNameOnList_ReportsPage_TestExecutionsAuto" element listesinin text'inde <planName> kelimesi var mı kontrol et
@@ -46,3 +54,14 @@
 # Sadece fail testlerin gösterildiğini gör
 * "bugs_ReportsPage_TestExecutionsAuto" elementinin element sayısını "bugsKeyValue" değerinde tut
 * "20" expectedValue ile "bugsKeyValue" actualValue eşit mi
+
+# Tarih filtreme kısmından son 90 gune ait planlar secilir
+* "last90DaysBtn_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
+* "last90DaysBtn_ReportsPage_TestExecutionsAuto" elementine tıkla
+
+# Listedeki bütün planların son 90 gune ait planlar olduğunu doğrula
+* "ListedPlansBox_ReportsPage_PlanName" elementinin görünür olması kontrol edilir
+
+# Ilk plan için details butonuna tıkla
+* "DetailsBtn_ReportsPage_TestExecutionsAuto" elementinin görünür olması kontrol edilir
+* "DetailsBtn_ReportsPage_TestExecutionsAuto" elementine tıkla

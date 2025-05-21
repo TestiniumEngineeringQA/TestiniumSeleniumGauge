@@ -6,22 +6,32 @@
   },
   {
     "key": "exportTableButton_ReportsPage_TestExecutionsAuto",
-    "value": "//div[@class='button-area']//button[text()='EXPORT TABLE']",
-    "type": "xpath"
+    "value": "export-table-btn",
+    "type": "id"
   },
   {
     "key": "projectsBox_ReportsPage_TestExecutionsAuto",
-    "value": "//ng-select[@id='projects']",
+    "value": "//*[@id='projects']/nz-select-top-control/nz-select-search/input",
     "type": "xpath"
   },
   {
     "key": "plansBox_ReportsPage_TestExecutionsAuto",
-    "value": "//ng-select[@id='plans']",
+    "value": "//*[@id='plans']/nz-select-top-control/nz-select-search/input",
     "type": "xpath"
   },
   {
-    "key": "runDateForm_ReportsPage_TestExecutionsAuto",
-    "value": "//div[@class='form-group' and .//label[text()='RUN DATE']  and .//input[@id='dateFrom'] and .//input[@id='dateTo']]",
+    "key": "runDateFrom_ReportsPage_TestExecutionsAuto",
+    "value": "//*[@id='dateFrom']/div/input",
+    "type": "xpath"
+  },
+  {
+    "key": "plansBox_ReportsPage_PlanName",
+    "value": "//*[@id='cdk-overlay-2']/nz-option-container/div/cdk-virtual-scroll-viewport/div[1]/nz-option-item/div",
+    "type": "xpath"
+  },
+  {
+    "key": "runDateTo_ReportsPage_TestExecutionsAuto",
+    "value": "//*[@id='dateTo']/div/input",
     "type": "xpath"
   },
   {
@@ -41,7 +51,7 @@
   },
   {
     "key": "projectNameOnList_ReportsPage_TestExecutionsAuto",
-    "value": "//div[@class='panel-body']//tbody//tr//td[.//span[text()='PROJECT NAME']]",
+    "value": "//*[@id=\"cdk-overlay-2\"]/nz-option-container/div/cdk-virtual-scroll-viewport/div[1]/nz-option-item",
     "type": "xpath"
   },
   {
@@ -68,5 +78,40 @@
     "key": "bugs_ReportsPage_TestExecutionsAuto",
     "value": ".fa.fa-bug",
     "type": "css"
+  },
+  {
+    "key": "todayBtn_ReportsPage_TestExecutionsAuto",
+    "value": "today-btn",
+    "type": "id"
+  },
+  {
+    "key": "last7DaysBtn_ReportsPage_TestExecutionsAuto",
+    "value": "last-7-days-btn",
+    "type": "id"
+  },
+  {
+    "key": "last14DaysBtn_ReportsPage_TestExecutionsAuto",
+    "value": "last-14-days-btn",
+    "type": "id"
+  },
+  {
+    "key": "last30DaysBtn_ReportsPage_TestExecutionsAuto",
+    "value": "last-30-days-btn",
+    "type": "id"
+  },
+  {
+    "key": "last90DaysBtn_ReportsPage_TestExecutionsAuto",
+    "value": "last-90-days-btn",
+    "type": "id"
+  },
+  {
+    "key": "ListedPlansBox_ReportsPage_PlanName",
+    "value": "//*[@id=\"main-section\"]/app-report-list/div/div/div[2]/div[1]/div/nz-table",
+    "type": "xpath"
+  },
+  {
+    "key": "DetailsBtn_ReportsPage_TestExecutionsAuto",
+    "value": "//a[starts-with(@id,\"execution-details-btn\")]",
+    "type": "xpath"
   }
 ]

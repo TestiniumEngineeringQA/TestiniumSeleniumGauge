@@ -71,7 +71,7 @@ public class StepTestiniumImplementation {
         for (WebElement element: elements) {
             String elementText= element.getText();
             logger.info("deger " +elementText);
-            Assert.assertTrue("Listede" + text + "kelimesi yok",elementText.toLowerCase(Locale.ROOT).contains(text));
+            Assert.assertTrue("Listede " + text + " kelimesi yok",elementText.toLowerCase(Locale.ROOT).contains(text));
             logger.info("Listede " + text + " kelimesi var");
         }
     }

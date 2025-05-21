@@ -10,8 +10,8 @@
 # Proje seçilir
 * "createNewProject_clickButton" elementinin görünür olması kontrol edilir
 * "createNewProject_clickButton" elementine tıkla
-* "projectName_createProject" elementinin görünür olması kontrol edilir
-* "projectName_createProject" elementine tıkla
+* "createNewProject_clickButton" elementine "DailyRunwWLg5" değerini yaz
+* "createNewProject_clickButton" elementine "ENTER" keyini yolla
 * "1" saniye bekle
 
 # <projectName> adlı proje seçilir.
@@ -28,6 +28,10 @@
 # Select Source File sayfasından cpt dosya seçilir
 * "selectSourceFileCpt" elementinin görünür olması kontrol edilir
 * "selectSourceFileCpt" elementine tıkla
+
+# Select Source File sayfasından spec dosya seçilir
+* "selectSourceFileSpec" elementinin görünür olması kontrol edilir
+* "selectSourceFileSpec" elementine tıkla
 
 # Save butonuna tıklanır
 * "saveButton_CreateNewScenario" elementinin görünür olması kontrol edilir
@@ -58,4 +62,4 @@
 * "selectTestMethod_ScenariosPage" elementine tıkla
 
 # Scenarios sayfasına geldiği görülür
-* Şu anki url "https://clouddev.testinium.io/scenario" içeriyor mu
+* Şu anki url "https://testinium.io/scenario" içeriyor mu

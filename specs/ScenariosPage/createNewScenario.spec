@@ -11,7 +11,7 @@ Tags: YeniBirSenaryoOlusturmaKontrolu
 * Create New Scenario tabına tıklanır
 * Proje seçilir
 * Senaryo adı girilir
-* Select Source File sayfasından dosya seçilir
+* Select Source File sayfasından cpt dosya seçilir
 * Save butonuna tıklanır
 
 Yeni bir senaryo oluşturken proje seçmeden Save butonuna tıklama kontrolü
@@ -50,10 +50,10 @@ Tags: YeniBirSenaryoOlustururkenSelectTestMethodsdanSenaryoSecmedenSaveButonunaT
 * Scenarios tabına tıklanır.
 * Create New Scenario tabına tıklanır
 * Proje seçilir
-* Select Source File sayfasından dosya seçilir
+/* Select Source File sayfasından dosya seçilir
+* Select Source File sayfasından cpt dosya seçilir
 * Save butonuna tıklanır
 * "2" saniye bekle
-* Select Source File sayfasından cpt dosya seçilir
 * Select Test Methods kısmının kırmızı renk olduğu görülür
 
 Yeni bir senaryo oluşturduktan sonra o senaryonun düzenlenmesi kontrolü
@@ -64,10 +64,8 @@ Tags: YeniBirSenaryoOlusturduktanSonraOSenaryonunDuzenlenmesiKontrolu
 * Create New Scenario tabına tıklanır
 * Proje seçilir
 * Senaryo adı girilir
-* Select Source File sayfasından dosya seçilir
-* "2" saniye bekle
-* Select Source File sayfasından cpt dosya seçilir
-* Select Source File sayfasından dosya seçilir
+/* Select Source File sayfasından dosya seçilir
+* Select Source File sayfasından spec dosya seçilir
 * Select Test Methods sayfasından senaryo seçilir
 * Save butonuna tıklanır
 

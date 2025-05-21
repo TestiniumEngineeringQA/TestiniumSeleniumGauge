@@ -11,10 +11,11 @@
 * "projectNameList" elementinin görünür olması kontrol edilir
 * "projectNameList" elementinin değerini temizle
 * "projectNameList" elementine <projectName> değerini yaz
-* "1" saniye bekle
+* "5" saniye bekle
 
 # Properties sayfasının ekrana geldiği görülür
-* Şu anki url "https://clouddev.testinium.io/scenario/edit/15552/properties" ile aynı mı
+* Şu anki url "https://testinium.io/scenario/edit/" içeriyor mu
+* Şu anki url "properties" içeriyor mu
 
 # Copy URL butonuna tıklanır
 * "copyUrlButton" elementinin görünür olması kontrol edilir
@@ -37,7 +38,7 @@
 * "fileContentPage" elementinin görünür olması kontrol edilir
 
 # Save butonunun active olmadığı görülür
-* "saveButton_Properties" elementinin görünür olmadığı kontrol edilir
+* "saveButton_Properties" elementinin "disabled" niteliği "true" değerine eşit mi
 
 # File Content tarafında değişiklik yapıldıktan sonra save butonuna tıklanır
 * "saveButton_Properties" elementinin görünür olması kontrol edilir
@@ -64,19 +65,19 @@
 * "applyButton" elementine tıkla
 
 # <expectedText> yazısının ekrana geldiği görülür
-* "textMessage" elementinin görünür olması kontrol edilir "90"
-* "textMessage" elementinin text değeri "Scenario successfully updated" değerine eşit mi
+* "textMessage" elementinin "innerText" niteliği "Scenario successfully updated" değerine eşit mi
 
 
 # Properties sayfasında kalınır
-* Şu anki url "https://clouddev.testinium.io/scenario/edit/15552/properties" ile aynı mı
+* Şu anki url "https://testinium.io/scenario/edit/" içeriyor mu
+* Şu anki url "properties" içeriyor mu
 
 # Save butonuna tıklanır.
 * "saveButton_Properties" elementinin görünür olması kontrol edilir
 * "saveButton_Properties" elementine tıkla
 
 # All Scenarios sayfasına yönlendirildiği görülür
-* Şu anki url "https://clouddev.testinium.io/scenario" ile aynı mı
+* Şu anki url "https://testinium.io/scenario" ile aynı mı
 
 # Cancel butonuna tıklanır.
 * "cancelButton" elementinin görünür olması kontrol edilir

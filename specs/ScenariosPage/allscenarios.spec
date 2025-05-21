@@ -8,7 +8,7 @@ AllScenarios - Dashboard sayfasından All Scenarios sayfasına geçiş
 Tags: DashboardSayfasindanAllScenariosSayfasinaGecis
 
 * Dashboard sayfasında sidebardan all scenarios tabına tıklanır
-* Şu anki url "https://clouddev.testinium.io/scenario" ile aynı mı
+* Şu anki url "https://testinium.io/scenario" ile aynı mı
 
 AllScenarios - All Scenarios sayfasından Dashboard sayfasına Home ikonu ile geçiş
 ----------------
@@ -16,21 +16,21 @@ Tags: AllScenariosSayfasindanDashboardSayfasinaHomeIkonuIleGecis
 
 * Dashboard sayfasında sidebardan all scenarios tabına tıklanır
 * All scenarios sayfasındaki home iconuna tıklanır
-* Şu anki url "https://clouddev.testinium.io/home" ile aynı mı
+* Şu anki url "https://testinium.io/home" ile aynı mı
 
 AllScenarios - All Scenarios sayfasından Project sayfasına geçiş
 ----------------
 Tags: AllScenariosSayfasindanProjectSayfasinaGecis
 
 * Dashboard sayfasında sidebardan Project tabına tıklanır
-* Şu anki url "https://clouddev.testinium.io/project" ile aynı mı
+* Şu anki url "https://testinium.io/project" ile aynı mı
 
 AllScenarios - All Scenarios sayfasından Plans sayfasına geçiş
 ----------------
 Tags: AllScenariosSayfasindanPlansSayfasinaGecis
 
 * Dashboard sayfasında sidebardan Plans tabına tıklanır
-* Şu anki url "https://clouddev.testinium.io/plan" ile aynı mı
+* Şu anki url "https://testinium.io/plan" ile aynı mı
 
 AllScenarios - All Scenarios sayfasından Test Executions Auto sayfasına geçiş
 ----------------

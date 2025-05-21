@@ -7,7 +7,7 @@
   },
   {
     "key": "projectTab_SideBarTabs",
-    "value": "//div[@class='sidebar']//a[@href='/project' and @ng-reflect-router-link-active='active']",
+    "value": "//div[@class='sidebar']//a[@href='/project']/span[text()='Projects']",
     "type": "xpath"
   },
   {
@@ -62,8 +62,8 @@
   },
   {
     "key": "editButton_ScenarioPage",
-    "value": "button[ng-reflect-router-link='./edit/15552']",
-    "type": "css"
+    "value": "bi-pencil-square",
+    "type": "class"
   },
   {
     "key": "copyUrlButton",
@@ -82,12 +82,12 @@
   },
   {
     "key": "selectSourceFileSpec",
-    "value": "//span[@node-path='Companies/companies.spec']",
+    "value": "//span[@node-path='example.spec']",
     "type": "xpath"
   },
   {
     "key": "selectSourceFileCpt",
-    "value": "//span[@node-path='Companies/companies.cpt']",
+    "value": "//span[@node-path='concepts/Cpt.cpt']",
     "type": "xpath"
   },
   {
@@ -97,23 +97,23 @@
   },
   {
     "key": "fileContentPage",
-    "value": "//div[@class='panel-heading margin-left-10 ng-tns-c290-14']/b[text()='FILE CONTENT']",
-    "type": "xpath"
+    "value": "simpleEditor",
+    "type": "id"
   },
   {
     "key": "saveButton_Properties",
-    "value": "//button[@class='btn btn-primary btn-lg ng-tns-c319-8 ng-star-inserted ladda-button']",
-    "type": "xpath"
+    "value": "button-save-file-content",
+    "type": "id"
   },
   {
     "key": "textMessage",
-    "value": "div[class*='sn-content']",
-    "type": "css"
+    "value": "//div[contains(@class, 'ng-star-inserted') and contains(text(), 'Scenario successfully updated.')]",
+    "type": "xpath"
   },
   {
     "key": "addButton",
-    "value": "//button[text()='COPY URL ']",
-    "type": "xpath"
+    "value": "btn-add-system-param",
+    "type": "id"
   },
   {
     "key": "cancelButton",
@@ -133,8 +133,8 @@
   },
   {
     "key": "createNewScenarioTab",
-    "value": "button[routerlink='/scenario/create']",
-    "type": "css"
+    "value": "create-scenario-button",
+    "type": "id"
   },
   {
     "key": "scenarioName_CreateNewScenarioPage",
@@ -169,7 +169,7 @@
   },
   {
     "key": "selectTestMethod_ScenariosPage",
-    "value": "//div[@class='ng-tns-c319-7 ng-star-inserted']//following-sibling::label[text()='@CompaniesSayfasindanDashboardSayfasinaGecis']",
+    "value": "//label[@for='radio0']",
     "type": "xpath"
   },
   {
@@ -195,8 +195,8 @@
   },
   {
     "key": "createNewProject_clickButton",
-    "value": "ng-arrow-wrapper",
-    "type": "class"
+    "value": "//*[@id='projectName']/nz-select-top-control/nz-select-search/input",
+    "type": "xpath"
   },
   {
     "key": "",

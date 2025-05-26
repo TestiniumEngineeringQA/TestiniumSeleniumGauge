@@ -56,13 +56,13 @@
   },
   {
     "key": "operation-report_AutomatedTests",
-    "value": "//a[@routerlink='/automated/operation-report' and contains(@class, 'active')]",
-    "type": "xpath"
+    "value": "operation-report-tab",
+    "type": "id"
   },
   {
     "key": "operationReport_AutomatedTests",
-    "value": "//table[@class='table table-has-child']",
-    "type": "xpath"
+    "value": "operation-report-table",
+    "type": "id"
   },
   {
     "key": "selectAPlatform_AutomatedTest",
@@ -76,8 +76,8 @@
   },
   {
     "key": "selectAndroid_AutomatedTest",
-    "value": "//a[@class='platform text-center']/label[text()='ANDROID APP']",
-    "type": "xpath"
+    "value": "platform-select-android-app",
+    "type": "id"
   },
   {
     "key": "selectOperatingSystemAndroid_AutomatedTest",

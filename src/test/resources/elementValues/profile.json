@@ -11,13 +11,13 @@
   },
   {
     "key": "dropdown_ProfilePage",
-    "value": "//a[@class='ant-dropdown-link ant-dropdown-trigger user-dropdown dropdown-toggle ng-star-inserted']",
+    "value": "//*[@id=\"user-dropdown\"]",
     "type": "xpath"
   },
   {
     "key": "saveButton_ProfilePage",
-    "value": "//button[@class='btn btn-primary btn-lg ladda-button']/span[text()='SAVE ']",
-    "type": "xpath"
+    "value": "save-button",
+    "type": "id"
   },
   {
     "key": "successMessage_ProfilePage",
@@ -26,8 +26,8 @@
   },
   {
     "key": "cancelButton_ProfilePage",
-    "value": "//button[@class='btn btn-outline btn-lg margin-right-20']",
-    "type": "xpath"
+    "value": "cancel-button",
+    "type": "id"
   },
   {
     "key": "ProfileTitle_ProfilePage",
@@ -52,8 +52,8 @@
   },
   {
     "key": "cancelbutton_Information",
-    "value": "//a[@href='/user/account/information'][text()='CANCEL']",
-    "type": "xpath"
+    "value": "cancel-button-basic",
+    "type": "id"
   },
   {
     "key": "users_Information",

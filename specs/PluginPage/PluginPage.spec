@@ -124,7 +124,7 @@ Tags: XrayPluginSettingSayfasindaSaveButonKontrolu
 * Xray kartında değişiklik yapılır
 * Save butonuna tıklanır for plugin page
 * "5" saniye bekle
-* Şu anki url "https://clouddev.testinium.io/user/account/plugin" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/user/account/plugin/edit/XRAY" ile aynı mı
 
 Xray Projenin Advance tab kontrolü
 ---------------------

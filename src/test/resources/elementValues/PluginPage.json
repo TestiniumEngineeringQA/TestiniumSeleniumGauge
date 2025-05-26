@@ -44,13 +44,13 @@
   {
 
     "key": "ApplyButton_AdvanceSetting",
-    "value": "//button[@type='button' and contains(@class, 'btn') and contains(@class, 'btn-primary') and contains(@class, 'btn-lg') and contains(@class, 'mr-3') and contains(@class, 'ladda-button') and @ng-reflect-loading='false']",
-    "type": "xpath"
+    "value": "apply-button",
+    "type": "id"
   },
   {
     "key": "ProjectTab_AdvancedTab",
-    "value": "//a[@href='/project/detail/456/advanced' and text()='ADVANCED']",
-    "type": "xpath"
+    "value": "tab-advanced",
+    "type": "id"
   },
   {
 

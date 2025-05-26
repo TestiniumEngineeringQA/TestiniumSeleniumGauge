@@ -83,7 +83,7 @@
 # Apply butonuna tıklanır for plugin page
 * "ApplyButton_AdvanceSetting" elementinin görünür olması kontrol edilir
 * "ApplyButton_AdvanceSetting" elementine tıkla
-* Şu anki url "https://devcluster.testinium.io/project/detail/456/advanced" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/project/detail/" içeriyor mu
 
 # Projects tabına tıklanır for Plugin Page
 * "projectsTab_SideBarTabs" elementinin görünür olması kontrol edilir

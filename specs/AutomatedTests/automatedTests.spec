@@ -45,7 +45,7 @@ Tags: AutomatedTestsSayfasindanReportsIcindekiTestExecutionsAutoSayfasinaGecis
 
 * Reports tabına tıkla
 * Test Executions Auto tabına tıkla
-* Şu anki url "https://devcluster.testinium.io/report" ile aynı mı
+* Şu anki url "https://devcluster.testinium.io/report" içeriyor mu
 
 Test-7: Automated Tests sayfasından Reports içindeki Sheduled Reports sayfasına geçiş
 ----------------
